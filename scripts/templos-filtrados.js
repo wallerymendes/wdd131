@@ -182,9 +182,12 @@ function setFilter(seletor, filterFunction) {
 
 }
 setFilter('#all', () => templos);
-setFilter('#old', templo => new Date (templo.consagracao) < cutoffDate);
-setFilter('#new', templo => new Date (templo.consagracao) > cutoffDate);
-setFilter('#large', templo => templo.area >= largeArea);
+setFilter('#old', templo => new Date(templo.consagracao) < cutoffDate);
+
+setFilter('#new', templo => new Date(templo.consagracao) >= newDate);
+
+setFilter('#large', templo => templo.area > largeArea);
+
 setFilter('#small', templo => templo.area < largeArea);
 
 /* CRIAR CARTÕES DOS TEMPLOS */
