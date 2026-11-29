@@ -184,7 +184,7 @@ function setFilter(seletor, filterFunction) {
 setFilter('#all', () => templos);
 setFilter('#old', templo => new Date(templo.consagracao) < cutoffDate);
 
-setFilter('#new', templo => new Date(templo.consagracao) >= newDate);
+setFilter('#new', templo => new Date(templo.consagracao) >= new Date);
 
 setFilter('#large', templo => templo.area > largeArea);
 
