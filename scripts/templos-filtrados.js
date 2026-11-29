@@ -73,8 +73,11 @@ function toggleActive(element) {
 //});
 
 
-const cutoffDate = new Date('1950-01-01');
-const largeArea = 50000;
+const cutoffDate = new Date("1900-01-01");
+const newDate = new Date("2001-01-01");
+
+const largeArea = 90000;
+const smallArea = 10000;
 
 function setFilter(seletor, filterFunction) {
     const element = document.querySelector(seletor);
@@ -184,11 +187,11 @@ function setFilter(seletor, filterFunction) {
 setFilter('#all', () => templos);
 setFilter('#old', templo => new Date(templo.consagracao) < cutoffDate);
 
-setFilter('#new', templo => new Date(templo.consagracao) >= new Date);
+setFilter('#new', templo => new Date(templo.consagracao) >= newDate);
 
 setFilter('#large', templo => templo.area > largeArea);
 
-setFilter('#small', templo => templo.area < largeArea);
+setFilter('#small', templo => templo.area < smallArea);
 
 /* CRIAR CARTÕES DOS TEMPLOS */
 
