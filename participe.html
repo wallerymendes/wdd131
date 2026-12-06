@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Faça parte do Página Delas Book Club e participe de nossos encontros presenciais de leitura.">
+    <title>Participe | Página Delas Book Club</title>
+
+    <link rel="stylesheet" href="projeto.css">
+    <script src="projeto.js" defer></script>
+</head>
+
+<body>
+
+    
+<header>
+    <div class="header-container">
+
+        <a href="projeto.html" class="logo">
+            <img src="imagens/logo-pagina-delas.png"
+                alt="Página Delas Book Club">
+        </a>
+
+        <button class="menu-button"
+            type="button"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false">
+
+        <nav class="navigation" aria-label="Navegação principal">
+            <ul>
+                <li><a href="projeto.html">Início</a></li>
+                <li><a href="edicoes.html">Edições anteriores</a></li>
+                <li>
+                    <a href="participe.html" aria-current="page">
+                        Participe
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+
+    <main class="participate-page">
+
+        <section class="participate-intro">
+            <h1>Faça parte dessa história</h1>
+
+            <p>
+                Gosta de ler e compartilhar suas impressões sobre os livros?
+                Queremos conhecer você! Preencha o formulário e demonstre
+                seu interesse em participar do Página Delas Book Club.
+            </p>
+        </section>
+
+        <section class="participate-form-section">
+
+            <form id="participate-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="first-name">Nome *</label>
+                        <input type="text" id="first-name"
+                            name="first-name"
+                            placeholder="Seu nome"
+                            autocomplete="given-name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">Sobrenome *</label>
+                        <input type="text" id="last-name"
+                            name="last-name"
+                            placeholder="Seu sobrenome"
+                            autocomplete="family-name"
+                            required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="phone">Número de telefone *</label>
+                        <input type="tel" id="phone"
+                            name="phone"
+                            placeholder="(00) 00000-0000"
+                            autocomplete="tel"
+                            required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="city">Cidade *</label>
+                        <input type="text" id="city"
+                            name="city"
+                            placeholder="Onde você mora?"
+                            autocomplete="address-level2"
+                            required>
+                    </div>
+
+                    <fieldset class="form-group full-width">
+                        <legend>
+                            Você já participou de um clube do livro? *
+                        </legend>
+
+                        <div class="radio-options">
+                            <label>
+                                <input type="radio"
+                                    name="book-club"
+                                    value="Sim"
+                                    required>
+                                Sim
+                            </label>
+
+                            <label>
+                                <input type="radio"
+                                    name="book-club"
+                                    value="Não">
+                                Não
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group full-width">
+                        <label for="reason">
+                            Por que gostaria de participar?
+                            <span>(Opcional)</span>
+                        </label>
+
+                        <textarea id="reason"
+                            name="reason"
+                            rows="5"
+                            placeholder="Conte um pouquinho, se desejar..."></textarea>
+                    </div>
+
+                </div>
+
+                <p class="required-note">* Campos obrigatórios</p>
+
+                <button type="submit" class="button">
+                    Enviar inscrição
+                </button>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    
+<footer>
+    <div class="footer-content">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Página Delas Book Club
+        </p>
+
+        <div class="footer-links">
+            <a href="https://www.instagram.com/paginadelasclub/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a href="referencias.html">Referências</a>
+        </div>
+
+    </div>
+</footer>
+
+
+</body>
+</html>
